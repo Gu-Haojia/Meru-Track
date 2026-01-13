@@ -34,4 +34,3 @@ python monitor.py --keyword "iphone" --watch --price-min 5000 --price-max 20000
 - `--print-initial`：仅用于查询模式；如果已加 `--watch`，首轮不会打印列表。
 - `--price-min` / `--price-max`：价格下限/上限（JPY，0 表示不限制）。过滤发生在抓取结果后进行本地筛选，非接口参数。
 
-通知使用 macOS 的 `osascript`，如果不可用则仅在终端输出。退出请直接 `Ctrl+C`。
